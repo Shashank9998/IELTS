@@ -1,0 +1,761 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Edge - Premium Preparation</title>
+    <link rel="stylesheet" href="{% static 'landingpage/css/style.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="" class="logo">
+                <i class="ri-graduation-cap-line logo-icon"></i>
+                <span>IELTS<span>Edge</span></span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#courses" class="nav-link">Courses</a></li>
+                    <li><a href="#mock-test" class="nav-link">Mock Tests</a></li>
+                    <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                    <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#login" class="nav-link-btn">Log In</a>
+                <a href="#book" class="cta-btn">Book Exam</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <i class="ri-menu-3-line"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+   <input type="checkbox" id="modal-toggle" class="modal-toggle">
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tag">&#127775; Premium IELTS Preparation</span>
+                <h1>Achieve Your Target Band Score With Confidence</h1>
+                <p>Unlock global opportunities with personalized courses, real-time mock tests, and expert feedback designed for success.</p>
+
+                <div class="hero-buttons">
+                    <label for="modal-toggle" class="btn-primary">Enroll Now</label>
+                    <a href="#mock-test" class="btn-secondary">Take a Free Mock Test</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15k+</h3>
+                        <p>Active Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>8.0+</h3>
+                        <p>Average Band Score</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal-overlay">
+        <div class="modal-card">
+            <label for="modal-toggle" class="close-btn">&times;</label>
+            
+            <div class="modal-header">
+                <span class="modal-badge">Application Form</span>
+                <h2>Begin Your Journey &#128640;</h2>
+                <p>Fill out the details below to unlock your personalized study path.</p>
+            </div>
+
+            <form class="elegant-form" onsubmit="alert('Application Submitted Successfully!');">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName"><i class="fa-regular fa-user"></i> Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fa-regular fa-envelope"></i> Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="course"><i class="fa-solid fa-graduation-cap"></i> Select Program</label>
+                        <select id="course" required>
+                            <option value="" disabled selected>Choose your plan</option>
+                            <option>IELTS General</option>
+                            <option>IELTS Academic</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="message"><i class="fa-regular fa-message"></i> Additional Information (Optional)</label>
+                    <textarea id="message" rows="3" placeholder="Let us know about your target band score or background..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Submit Application <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <section class="about-section" id="about">
+    <div class="section-container">
+        
+        <div class="about-grid">
+            
+            <div class="about-content">
+                <span class="section-tag">&#127891; About the Founder</span>
+                <h2>Guiding Students to Global Success</h2>
+                <p class="about-desc">
+                    Hi, I'm Avni Patel. After helping <strong>1,000+ students</strong> achieve their target band scores and secure admissions at top global universities, I realized that the secret to a high IELTS band score isn't just hard work—it's having the right strategy.
+                </p>
+                <p class="about-desc">
+                    IELTS Edge was created to give you the exact computer-based exam ecosystem, expert review, and feedback loops you need to perform with confidence on test day.
+                </p>
+
+                <div class="about-metrics">
+                    <div class="metric-box">
+                        <h3>98%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                    <div class="metric-box">
+                        <h3>7.5+</h3>
+                        <p>Avg. Band Score</p>
+                    </div>
+                    <div class="metric-box">
+                        <h3>1,000+</h3>
+                        <p>Mentored Students</p>
+                    </div>
+                </div>
+
+                <a href="#courses" class="about-btn">Explore Courses <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+            <div class="about-visual">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Shashank Patel - IELTS Mentor" class="about-img">
+                    
+                    <div class="floating-badge">
+                        <i class="ri-medal-2-line"></i>
+                        <div class="badge-text">
+                            <h4>5+ Years</h4>
+                            <p>Expertise in IELTS Coaching</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section class="features-section" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2>Premium Learning Experience</h2>
+                <p>Designed by industry experts to help you achieve the band score you truly deserve.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <i class="ri-survey-line"></i>
+                    </div>
+                    <h3>Adaptive Mock Tests</h3>
+                    <p>Experience real-time CBT-based mock exams with detailed analysis to track your strengths and
+                        weaknesses.</p>
+                    <a href="#" class="feature-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="feature-card highlighted">
+                    <div class="feature-icon-box">
+                        <i class="ri-user-voice-line"></i>
+                    </div>
+                    <h3>Personalized Mentorship</h3>
+                    <p>Get 1-on-1 speaking and writing evaluations from certified trainers with targeted feedback.</p>
+                    <a href="#" class="feature-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon-box">
+                        <i class="ri-vidicon-line"></i>
+                    </div>
+                    <h3>Interactive Video Lectures</h3>
+                    <p>Access 100+ hours of high-definition pre-recorded and live modules for all four sections.</p>
+                    <a href="#" class="feature-link">Learn More <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       <input type="checkbox" id="modal-toggle" class="modal-toggle">
+
+    <section class="courses-section" id="courses">
+        <div class="section-container">
+
+            <div class="section-header">
+                <span class="section-tag">&#127775; Premium Programs</span>
+                <h2>Master the IELTS Exam</h2>
+                <p>Select the ideal preparatory course designed by experts to help you achieve your desired band score.
+                </p>
+            </div>
+
+            <div class="courses-grid">
+
+                <div class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">
+                            <i class="ri-book-open-line"></i>
+                        </div>
+                        <span class="course-duration">
+                            <i class="ri-time-line"></i> 8 Weeks
+                        </span>
+                    </div>
+
+                    <div class="course-body">
+                        <h3>IELTS General Training</h3>
+                        <p>Designed for immigration and work purposes. Master reading, writing, speaking, and listening
+                            with targeted practice tests.</p>
+
+                        <ul class="course-features">
+                            <li class="course-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 15+ Practice Tests
+                            </li>
+                            <li class="course-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 1-on-1 Speaking Mock
+                            </li>
+                            <li class="course-features__item">
+                                <i class="ri-checkbox-circle-line"></i> Expert Essay Review
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="course-footer">
+                        <div class="course-price">
+                            <span class="course-price__currency">$</span>
+                            <span class="course-price__amount">299</span>
+                        </div>
+                        <!-- <a href="#enroll" class="course-btn">Enroll Now</a> -->
+                        <label for="modal-toggle" class="btn-primary">Enroll Now</label>
+
+                    </div>
+                </div>
+
+                <div class="course-card course-card--featured">
+                    <span class="course-badge course-badge--featured">Most Popular</span>
+
+                    <div class="course-header">
+                        <div class="course-icon">
+                            <i class="ri-award-line"></i>
+                        </div>
+                        <span class="course-duration">
+                            <i class="ri-time-line"></i> 12 Weeks
+                        </span>
+                    </div>
+
+                    <div class="course-body">
+                        <h3>IELTS Academic Mastery</h3>
+                        <p>The ultimate preparation course for university admission. Includes advanced strategies and
+                            personalized feedback.</p>
+
+                        <ul class="course-features">
+                            <li class="course-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 40+ Advanced Modules
+                            </li>
+                            <li class="course-features__item">
+                                <i class="ri-checkbox-circle-line"></i> Unlimited Speaking Sessions
+                            </li>
+                            <li class="course-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 24/7 Priority Support
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="course-footer">
+                        <div class="course-price">
+                            <span class="course-price__currency">$</span>
+                            <span class="course-price__amount">499</span>
+                        </div>
+                        <!-- <a href="#enroll" class="course-btn course-btn--featured">Enroll Now</a> -->
+                        <label for="modal-toggle" class="btn-primary">Enroll Now</label>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <div class="modal-overlay">
+        <div class="modal-card">
+            <label for="modal-toggle" class="close-btn">&times;</label>
+            
+            <div class="modal-header">
+                <span class="modal-badge">Application Form</span>
+                <h2>Begin Your Journey &#128640;</h2>
+                <p>Fill out the details below to unlock your personalized study path.</p>
+            </div>
+
+            <form class="elegant-form" onsubmit="alert('Application Submitted Successfully!');">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName"><i class="fa-regular fa-user"></i> Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fa-regular fa-envelope"></i> Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email address" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="course"><i class="fa-solid fa-graduation-cap"></i> Select Program</label>
+                        <select id="course" required>
+                            <option value="" disabled selected>Choose your plan</option>
+                            <option>IELTS General</option>
+                            <option>IELTS Academic</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="message"><i class="fa-regular fa-message"></i> Additional Information (Optional)</label>
+                    <textarea id="message" rows="3" placeholder="Let us know about your target band score or background..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Submit Application <i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <section class="mock-section" id="mock-test">
+        <div class="section-container">
+
+            <div class="section-header">
+                <span class="section-tag">&#128187; CBT Exam Simulator</span>
+                <h2>Adaptive Mock Tests</h2>
+                <p>Simulate the exact computer-based IELTS environment with real-time analytics and score predictors.
+                </p>
+            </div>
+
+            <div class="mock-grid">
+
+                <div class="mock-card">
+                    <div class="mock-header">
+                        <div class="mock-icon">
+                            <i class="ri-survey-line"></i>
+                        </div>
+                        <span class="mock-type">Practice Pack</span>
+                    </div>
+
+                    <div class="mock-body">
+                        <h3>Essential Mock Set</h3>
+                        <p>Perfect for a quick evaluation of your current preparation level and pacing before the test
+                            date.</p>
+
+                        <ul class="mock-features">
+                            <li class="mock-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 5 Computer-Based Exams
+                            </li>
+                            <li class="mock-features__item">
+                                <i class="ri-checkbox-circle-line"></i> Section-wise performance tracking
+                            </li>
+                            <li class="mock-features__item">
+                                <i class="ri-close-circle-line text-muted"></i> No Model Answers Included
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mock-footer">
+                        <div class="mock-price">
+                            <span class="mock-price__currency">$</span>
+                            <span class="mock-price__amount">49</span>
+                        </div>
+                        <a href="#buy-essential" class="mock-btn">Get Access</a>
+                    </div>
+                </div>
+
+                <div class="mock-card mock-card--featured">
+                    <span class="mock-badge mock-badge--featured">Recommended</span>
+
+                    <div class="mock-header">
+                        <div class="mock-icon">
+                            <i class="ri-bar-chart-box-line"></i>
+                        </div>
+                        <span class="mock-type mock-type--featured">All-Inclusive</span>
+                    </div>
+
+                    <div class="mock-body">
+                        <h3>Pro Simulator Suite</h3>
+                        <p>The comprehensive real-world simulator with advanced AI corrections and detailed video
+                            review.</p>
+
+                        <ul class="mock-features">
+                            <li class="mock-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 20+ Full CBT Tests
+                            </li>
+                            <li class="mock-features__item">
+                                <i class="ri-checkbox-circle-line"></i> AI Evaluation (Reading/Listening)
+                            </li>
+                            <li class="mock-features__item">
+                                <i class="ri-checkbox-circle-line"></i> Band Predictor & Solutions
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mock-footer">
+                        <div class="mock-price">
+                            <span class="mock-price__currency">$</span>
+                            <span class="mock-price__amount">99</span>
+                        </div>
+                        <a href="#buy-pro" class="mock-btn mock-btn--featured">Upgrade Now</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="pricing-section" id="pricing">
+        <div class="section-container">
+
+            <div class="section-header">
+                <span class="section-tag">&#128176; Flexible Plans</span>
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the plan that fits your preparation journey. Upgrade, downgrade, or pause anytime.</p>
+            </div>
+
+            <div class="pricing-grid">
+
+                <div class="price-card">
+                    <div class="price-header">
+                        <div class="price-icon">
+                            <i class="ri-user-3-line"></i>
+                        </div>
+                        <span class="price-type">Starter Pack</span>
+                    </div>
+
+                    <div class="price-body">
+                        <h3>Self-Paced Plan</h3>
+                        <p>Ideal for independent learners who want to test their skills and review core learning
+                            material.</p>
+
+                        <ul class="price-features">
+                            <li class="price-features__item">
+                                <i class="ri-checkbox-circle-line"></i> Basic Video Modules
+                            </li>
+                            <li class="price-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 5 Practice Tests
+                            </li>
+                            <li class="price-features__item text-muted">
+                                <i class="ri-close-circle-line"></i> No Expert Evaluation
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="price-footer">
+                        <div class="price-amount-box">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">19</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <a href="#buy-starter" class="price-btn">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="price-card price-card--featured">
+                    <span class="price-badge price-badge--featured">Best Seller</span>
+
+                    <div class="price-header">
+                        <div class="price-icon">
+                            <i class="ri-vip-crown-2-line"></i>
+                        </div>
+                        <span class="price-type price-type--featured">Complete Access</span>
+                    </div>
+
+                    <div class="price-body">
+                        <h3>All-Access Pro Plan</h3>
+                        <p>Get full access to mock tests, instructor sessions, and guaranteed band improvement tools.
+                        </p>
+
+                        <ul class="price-features">
+                            <li class="price-features__item">
+                                <i class="ri-checkbox-circle-line"></i> All Advanced Modules
+                            </li>
+                            <li class="price-features__item">
+                                <i class="ri-checkbox-circle-line"></i> 24/7 Priority Support
+                            </li>
+                            <li class="price-features__item">
+                                <i class="ri-checkbox-circle-line"></i> Weekly 1-on-1 Mentorship
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="price-footer">
+                        <div class="price-amount-box">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount">79</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <a href="#buy-pro" class="price-btn price-btn--featured">Get Started</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews-section">
+    <div class="container">
+        
+        <div class="section-header">
+            <span class="badge">&#127775; Student Success Stories</span>
+            <h2>What Our Students Say</h2>
+            <p>Join thousands of successful candidates who achieved their target bands with us.</p>
+        </div>
+
+        <div class="reviews-grid">
+
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Student" class="reviewer-img">
+                    <div class="reviewer-details">
+                        <h4>Aarati Patel</h4>
+                        <span>IELTS Academic - Band 8.0</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"The personal feedback sessions and daily mock tests made a huge difference. The strategies provided for the writing section were extremely helpful!"</p>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" alt="Student" class="reviewer-img">
+                    <div class="reviewer-details">
+                        <h4>Rahul Sharma</h4>
+                        <span>IELTS General - Band 7.5</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"I really appreciate the 24/7 doubt clearing facility. The study materials are well-structured and up-to-date with the latest exam patterns."</p>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-info">
+                    <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=100&q=80" alt="Student" class="reviewer-img">
+                    <div class="reviewer-details">
+                        <h4>Priya Singh</h4>
+                        <span>IELTS Academic - Band 8.5</span>
+                    </div>
+                </div>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="review-text">"An amazing platform! The speaking mock sessions exactly simulated the real exam environment, which boosted my confidence significantly."</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="contact-section">
+    <div class="container">
+        
+        <div class="section-header">
+            <span class="badge"><i class="fa-solid fa-phone" style="color: brown;"></i> Get in Touch</span>
+            <h2>Contact Our Experts</h2>
+            <p>Have questions about courses, batches, or study material? Reach out to us today.</p>
+        </div>
+
+        <div class="contact-wrapper">
+            
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p class="info-desc">Fill out the form or use our contact details to reach our support team.</p>
+                
+                <div class="info-list">
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <a href="mailto:avnipatel9977@gmail.com">avnipatel9977@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Call/WhatsApp</h4>
+                            <a href="tel:+919328649313">+91 9328649313</a>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4>Office Location</h4>
+                            <p>Ahmedabad, Gujarat, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="c-name"><i class="fa-regular fa-user"></i> Your Name</label>
+                            <input type="text" id="c-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="c-email"><i class="fa-regular fa-envelope"></i> Your Email</label>
+                            <input type="email" id="c-email" placeholder="Enter your email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="c-subject"><i class="fa-solid fa-tag"></i> Subject</label>
+                        <input type="text" id="c-subject" placeholder="Course Enquiry" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="c-message"><i class="fa-regular fa-message"></i> Message</label>
+                        <textarea id="c-message" rows="4" placeholder="Type your message here..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Send Message <i class="fa-solid fa-paper-plane"></i></span>
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <footer class="footer-section" id="footer">
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">
+                        <i class="ri-graduation-cap-line logo-icon"></i>
+                        <span>IELTS<span>Edge</span></span>
+                    </a>
+                    <p class="footer-desc">
+                        Unlock global opportunities with personalized courses, real-time mock tests, and expert feedback
+                        designed for success.
+                    </p>
+                    <div class="footer-socials">
+                        <!-- <a href="#" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a> -->
+                        <a href="https://github.com/Shashank9998" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                        <a href="https://www.linkedin.com/in/shashankkumar-patel-63a333245/" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features"><i class="ri-arrow-right-s-line"></i> Why Choose Us</a></li>
+                        <li><a href="#courses"><i class="ri-arrow-right-s-line"></i> Our Courses</a></li>
+                        <li><a href="#mock-test"><i class="ri-arrow-right-s-line"></i> Mock Tests</a></li>
+                        <li><a href="#pricing"><i class="ri-arrow-right-s-line"></i> Pricing Plans</a></li>
+                        <li><a href="#reviews"><i class="ri-arrow-right-s-line"></i> Student Reviews</a></li>
+                        <li><a href="#contact"><i class="ri-arrow-right-s-line"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Support & Help</h4>
+                    <ul class="footer-contact">
+                        <li><i class="ri-map-pin-2-line"></i> 124, Sector-4, Innovation Zone, NY</li>
+                        <li><i class="ri-mail-line"></i> support@ieltsedge.com</li>
+                        <li><i class="ri-phone-line"></i> +1 (888) 456-7890</li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p class="footer-news-desc">Subscribe to get the latest band scoring tips and resource updates.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();">
+                        <input type="email" placeholder="Your email address" required aria-label="Newsletter Email">
+                        <button type="submit" class="newsletter-btn" aria-label="Submit">
+                            <i class="ri-send-plane-2-line"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 IELTSEdge. All rights reserved by the respective owners.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+    <a href="" id="scrollToTopBtn" class="scroll-top-btn" aria-label="Go to top">
+    <i class="ri-arrow-up-line"></i>
+</a>
+</body>
+
+</html>
